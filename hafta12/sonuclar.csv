@@ -1,0 +1,19 @@
+Yöntem,Model,Accuracy,Balanced Acc,Macro Precision,Macro Recall,Macro F1,Weighted F1,<30 Recall,<30 F1,ROC-AUC
+Orijinal (Yöntem yok),Logistic Regression,0.5734,0.3908,0.4675,0.3908,0.3624,0.5083,0.0111,0.0215,0.661
+Orijinal (Yöntem yok),Random Forest,0.579,0.3947,0.3693,0.3947,0.3645,0.5159,0.0,0.0,0.671
+Random Over-Sampling,Logistic Regression,0.4984,0.45,0.4372,0.45,0.4328,0.515,0.3569,0.242,0.655
+Random Over-Sampling,Random Forest,0.5047,0.4563,0.4422,0.4563,0.4379,0.5204,0.3689,0.2492,0.6662
+SMOTE,Logistic Regression,0.4956,0.4478,0.4349,0.4478,0.4301,0.5121,0.3591,0.2412,0.654
+SMOTE,Random Forest,0.5528,0.4334,0.4417,0.4334,0.4347,0.5405,0.1649,0.1841,0.6575
+ADASYN,Logistic Regression,0.4901,0.4485,0.4385,0.4485,0.4323,0.508,0.328,0.2391,0.6537
+ADASYN,Random Forest,0.5582,0.4303,0.4456,0.4303,0.4309,0.5436,0.1107,0.1485,0.657
+Random Under-Sampling,Logistic Regression,0.4946,0.4469,0.4344,0.4469,0.4298,0.5115,0.3542,0.2396,0.6528
+Random Under-Sampling,Random Forest,0.4777,0.457,0.4373,0.457,0.4246,0.4995,0.452,0.2604,0.6591
+Tomek Links,Logistic Regression,0.57,0.3891,0.4535,0.3891,0.3622,0.5042,0.02,0.0373,0.6602
+Tomek Links,Random Forest,0.5781,0.3907,0.5783,0.3907,0.3577,0.5082,0.0022,0.0044,0.6712
+SMOTE + Tomek (Hibrit),Logistic Regression,0.4773,0.4492,0.4341,0.4492,0.4206,0.4987,0.4249,0.2472,0.6538
+SMOTE + Tomek (Hibrit),Random Forest,0.5406,0.4375,0.4394,0.4375,0.434,0.5324,0.2311,0.2138,0.6584
+SMOTE + ENN (Hibrit),Logistic Regression,0.2084,0.38,0.4519,0.38,0.1803,0.1928,0.944,0.2168,0.6431
+SMOTE + ENN (Hibrit),Random Forest,0.2638,0.405,0.4449,0.405,0.236,0.2698,0.8973,0.2276,0.6477
+Class Weight (balanced),Logistic Regression,0.4976,0.4488,0.4362,0.4488,0.4318,0.514,0.3551,0.2408,0.6553
+Class Weight (balanced),Random Forest,0.4949,0.4557,0.4405,0.4557,0.4334,0.5135,0.3929,0.2507,0.6655
