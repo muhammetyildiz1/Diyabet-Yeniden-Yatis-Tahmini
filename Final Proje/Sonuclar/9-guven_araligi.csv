@@ -1,0 +1,3 @@
+Model,ROC_AUC,ROC alt,ROC üst,PR_AUC,PR alt,PR üst,F1,F1 alt,F1 üst
+Temel model,0.636,0.624,0.647,0.194,0.182,0.208,0.022,0.014,0.03
+Final model,0.696,0.685,0.707,0.258,0.242,0.276,0.308,0.294,0.322
