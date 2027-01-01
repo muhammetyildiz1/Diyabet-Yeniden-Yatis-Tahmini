@@ -19,7 +19,7 @@ Bir diyabet hastası taburcu olduktan sonra 30 gün içinde tekrar hastaneye yat
 - Boyut indirgeme (PCA, SVD, LDA) ve kümeleme (K-Means, GMM, BIRCH, Hiyerarşik, DBSCAN) yöntemlerini de denedik. Hiçbiri sonucu iyileştirmediği için final modelde kullanmadık.
 - Final model: **dengeleme yapılmamış CatBoost + 0.14 eşik.**
 
-## Sonuçlar (test kümesi)
+## Sonuçlar
 
 | Model | ROC-AUC | PR-AUC | F1 | Yakalanan tekrar yatışlar |
 |---|---|---|---|---|
