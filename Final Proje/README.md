@@ -30,6 +30,12 @@ Bir diyabet hastası taburcu olduktan sonra 30 gün içinde tekrar hastaneye yat
 
 Ablasyonda üç katkımızı birden çıkarınca PR-AUC 0.258'den 0.239'a düştü. Hata analizinde modelin en çok ilk kez gelen hastalarda zorlandığını gördük: kaçırdığı hastaların %76'sı veri setindeki ilk kaydında.
 
+## Nasıl çalıştırılır
+
+1. Kütüphaneleri kurun: `pip install -r requirements.txt`
+2. Veri seti `Veri/` klasöründe hazır.
+3. Notebook'ları `Kodlar/` klasöründen sırayla çalıştırın. 3. notebook sonrakilerin kullandığı veriyi oluşturduğu için mutlaka çalıştırılmalı.
+
 | Sıra | Notebook | Ne yapıyor |
 |---|---|---|
 | 1 | `1-veri_bolme` | Hasta bazlı train/val/test bölmesi |
