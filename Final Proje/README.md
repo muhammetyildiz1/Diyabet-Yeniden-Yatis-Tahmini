@@ -35,28 +35,6 @@ Bir diyabet hastası taburcu olduktan sonra 30 gün içinde tekrar hastaneye yat
 
 Ablasyonda üç katkımızı birden çıkarınca PR-AUC 0.258'den 0.239'a düştü. Hata analizinde modelin en çok ilk kez gelen hastalarda zorlandığını gördük: kaçırdığı hastaların %76'sı veri setindeki ilk kaydında.
 
-## Klasör yapısı
-
-```
-Final Proje/
-├── Kodlar/          1'den 9'a kadar notebook'lar
-├── Rapor/           Final_Rapor.pdf ve Final_Rapor.docx
-├── Sekiller/        notebook'ların ürettiği grafikler
-├── Sonuclar/        sonuç tabloları (csv)
-├── Splits/          hasta bazlı bölme (train/val/test indeksleri)
-├── Veri/            ham veri seti (diabetic_data.csv, IDS_mapping.csv)
-└── requirements.txt
-```
-
-## Nasıl çalıştırılır
-
-1. Python 3.11 kullandık. Kütüphaneleri kurun:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Veri seti `Veri/` klasöründe hazır, ayrıca indirmenize gerek yok. Veri [UCI Machine Learning Repository](https://doi.org/10.24432/C5230J)'den alındı ve CC BY 4.0 lisansıyla paylaşılıyor.
-3. Notebook'ları `Kodlar/` klasöründen sırayla çalıştırın:
-
 | Sıra | Notebook | Ne yapıyor |
 |---|---|---|
 | 1 | `1-veri_bolme` | Hasta bazlı train/val/test bölmesi |
