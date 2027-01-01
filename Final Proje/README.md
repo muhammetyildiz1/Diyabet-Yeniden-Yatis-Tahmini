@@ -1,10 +1,5 @@
 # Diyabet Hastalarında 30 Günlük Tekrar Yatış Tahmini
 
-BIL 431 Makine Öğrenmesi dersinin final projesi.
-
-**Ekip:** Büşra Yılmaz, Muhammet Yıldız, Mahsun Oral  
-**Danışman:** Dr. Öğr. Üyesi Zeynel Abidin Samak
-
 ## Problem
 
 Bir diyabet hastası taburcu olduktan sonra 30 gün içinde tekrar hastaneye yatacak mı? Bunu taburcu olmadan önce tahmin edebilirsek, riskli hastalar için yakın takip planlanabilir.
