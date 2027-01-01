@@ -13,8 +13,8 @@ Bir diyabet hastası taburcu olduktan sonra 30 gün içinde tekrar hastaneye yat
 
 ## Ne yaptık
 
-- Veriyi **hasta bazlı** böldük. Aynı hastanın kayıtları hem eğitimde hem testte olamıyor.
-- Veriden bir şey öğrenen bütün ön işleme adımları her turda **sadece eğitim kısmından** öğreniyor, böylece sızıntı olmuyor.
+- Veriyi hasta bazlı böldük. Aynı hastanın kayıtları hem eğitimde hem testte olamıyor.
+- Veriden bir şey öğrenen bütün ön işleme adımları her turda sadece eğitim kısmından öğreniyor, böylece sızıntı olmuyor.
 - Temel model olarak ham veriyle Lojistik Regresyon kurduk. Sonra 7 modeli ve 4 dengesizlik yöntemini aynı 5 katlı çapraz doğrulamada karşılaştırdık.
 - **Özgün katkılarımız:**
   - Hastanın önceki kayıtlarından **hasta geçmişi** özellikleri ürettik.
