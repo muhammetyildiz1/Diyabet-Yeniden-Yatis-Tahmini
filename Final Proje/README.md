@@ -41,7 +41,3 @@ Ablasyonda üç katkımızı birden çıkarınca PR-AUC 0.258'den 0.239'a düşt
 | 7 | `7-boyut_indirgeme_kumeleme` | Boyut indirgeme ve kümeleme denemeleri |
 | 8 | `8-ablasyon` | Katkıların tek tek çıkarılması |
 | 9 | `9-test` | Final test, güven aralıkları ve hata analizi |
-
-`Splits/` klasöründeki bölme hazır geldiği için 1. notebook'u çalıştırmasanız da olur. 3. notebook'u ise mutlaka çalıştırın, çünkü sonraki notebook'lar onun oluşturduğu veriyi okuyor.
-
-**Not:** CatBoost olan notebook'lar uzun sürüyor. Bizim bilgisayarımızda 6, 7 ve 8. notebook'ların her biri 1 ile 3 saat arası sürdü. Bütün denemelerde rastgelelik tohumu 42.
